@@ -142,11 +142,6 @@ footer {
     padding: 10px 0;
 }
 
-/* ========================= */
-/* NOVOS ESTILOS PARA HOME   */
-/* ========================= */
-
-/* HERO (imagem + texto lado a lado) */
 .hero {
     display: flex;
     align-items: center;
@@ -164,68 +159,13 @@ footer {
     flex: 1;
 }
 
-/* seção de diferenciais */
 .lista-diferenciais {
     list-style: disc;
     margin: 20px auto;
     max-width: 600px;
     text-align: left;
-
 }
 
-/* cards de destaque */
-.cards-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    padding: 20px 40px;
-}
-.card {
-    background: white;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    overflow: hidden;
-    text-align: center;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
-}
-.card img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-}
-.card-body {
-    padding: 12px;
-}
-.card-body h3 {
-    margin: 6px 0;
-    font-size: 1.05rem;
-    color: #0D2B19;
-}
-.price {
-    color: #0D2B19;
-    font-weight: bold;
-}
-
-/* tabela de depoimentos */
-.testimonials-table {
-    width: 90%;
-    margin: 20px auto;
-    border-collapse: collapse;
-    background: white;
-    border: 1px solid #ddd;
-}
-.testimonials-table th,
-.testimonials-table td {
-    padding: 12px;
-    border-bottom: 1px solid #ddd;
-    text-align: left;
-}
-.testimonials-table thead th {
-    background: #0D2B19;
-    color: white;
-}
-
-/* call-to-action no final da home */
 .home-cta {
     margin: 30px auto;
     padding: 20px;
@@ -236,30 +176,4 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
-
-/* responsivo */
-@media (max-width: 1000px) {
-    .cards-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    .hero {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 24px 20px;
-    }
-    .hero img {
-        width: 100%;
-        height: 260px;
-    }
-}
-@media (max-width: 600px) {
-    .cards-grid {
-        grid-template-columns: 1fr;
-    }
-    .home-cta {
-        flex-direction: column;
-        gap: 15px;
-        text-align: center;
-    }
 }
