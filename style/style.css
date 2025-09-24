@@ -1,3 +1,4 @@
+
 *{
     box-sizing: border-box;
 }
@@ -9,6 +10,34 @@ body {
     padding-top: 120px;
 }
 
+.secao-destaque {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    padding: 40px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+.secao-destaque-img {
+    width: 280px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+.secao-destaque-text {
+    flex: 1;
+}
+
+.secao-destaque-text .lista-link a{
+    color: inherit;
+    text-decoration: none;
+}
+
+#iframe{
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px; 
+    max-width: 600px; 
+}
 
 .topo {
     background-color: #0D2B19;
@@ -104,12 +133,23 @@ h2{
     border-radius: 10px;
 }
 
-
 .listas {
     display: flex;
     justify-content:center;
     gap: 50px;
     padding: 30px;
+}
+
+.lista-diferenciais {
+    list-style: disc;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: left;
+}
+
+.contato .lista-link a{
+    color: inherit;
+    text-decoration: none;
 }
 
 .contato {
@@ -137,36 +177,7 @@ h2{
     background: #fff; 
     }
 
-footer {
-    background-color: #0D2B19;
-    padding: 10px 0;
-}
-
-.hero {
-    display: flex;
-    align-items: center;
-    gap: 36px;
-    padding: 40px;
-    background: white;
-    border-bottom: 1px solid #ddd;
-}
-.hero img {
-    width: 280px;
-    border-radius: 12px;
-    object-fit: cover;
-}
-.hero-text {
-    flex: 1;
-}
-
-.lista-diferenciais {
-    list-style: disc;
-    margin: 20px auto;
-    max-width: 600px;
-    text-align: left;
-}
-
-.home-cta {
+.reserva {
     margin: 30px auto;
     padding: 20px;
     background: white;
@@ -176,4 +187,32 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.pedido {
+  text-align: center;
+  margin: 30px auto;
+  max-width: 600px;
+  padding: 20px;
+  background-color: #f9f9f9; 
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.pedido h2 {
+  margin-bottom: 15px;
+  font-size: 1.5em;
+  color: #333;
+}
+.pedido ol {
+  list-style-position: inside; 
+  text-align: left; 
+  display: inline-block; 
+  margin: 0;
+  padding: 0;
+}
+
+footer {
+    background-color: #0D2B19;
+    padding: 10px 0;
 }
